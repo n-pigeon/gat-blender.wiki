@@ -1,4 +1,4 @@
-Welcome to the gat-blender wiki!
+__Welcome to the **gat-blender** wiki!__
 
 ### Contents:
 1. [[User Documentation]] (Soon)
